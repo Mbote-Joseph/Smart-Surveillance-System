@@ -1,0 +1,12 @@
+train: ../dataset/train/images
+val: ../dataset/val/images
+test: ../dataset/test/images
+
+nc: 6
+names:
+  - pistol
+  - smartphone
+  - knife
+  - monedero
+  - billete
+  - tarjeta
